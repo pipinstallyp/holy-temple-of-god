@@ -1,0 +1,20 @@
+delegation:
+  default_max_depth: 3
+  default_ttl_seconds: 1800
+  single_active_job_per_worker: true
+  require_task_id: true
+  coordination_mode: threaded-observation-only
+
+rules:
+  - from: ra
+    to:
+      - osiris
+      - bastet
+      - anubis
+  - from: osiris
+    to: []
+  - from: bastet
+    to: []
+  - from: anubis
+    to: []
+

@@ -1,0 +1,15 @@
+memory_scopes:
+  workspace:
+    purpose: durable operator intent and conventions
+  surface:
+    purpose: room-specific behavior and message contract
+  agent:
+    purpose: specialist role memory and preferences
+  task:
+    purpose: short-lived work context and outcomes
+
+rules:
+  - task memory can flow into workspace memory only after explicit reflection or approval
+  - agent memory must not overwrite another agent's memory
+  - surface memory must not leak secrets into frontstage surfaces
+

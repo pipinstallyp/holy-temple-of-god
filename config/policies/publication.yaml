@@ -1,0 +1,9 @@
+publication:
+  default_mode: private-first
+
+rules:
+  - built_is_not_published
+  - published_is_not_delivered
+  - frontstage surfaces receive urls or attachments, not server paths
+  - anubis must approve public exposure for new app surfaces
+

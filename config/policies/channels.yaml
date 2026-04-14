@@ -1,0 +1,22 @@
+surfaces:
+  primordial-waters:
+    projection: frontstage
+    forbidden:
+      - secrets
+      - internal_paths
+      - raw_tool_output
+    preferred:
+      - concise_status
+      - human_language
+      - clickable_results
+
+  house-of-maat:
+    projection: coordination
+    forbidden:
+      - secrets
+    preferred:
+      - task_packets
+      - explicit_plans
+      - checkpoints
+      - verification_notes
+

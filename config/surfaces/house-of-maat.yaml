@@ -1,0 +1,23 @@
+surface_id: house-of-maat
+display_name: house of ma'at
+platform: telegram
+role: coordination
+
+message_contract:
+  allowed_message_kinds:
+    - assignment
+    - plan
+    - checkpoint
+    - blocker
+    - artifact_status
+    - delivery_summary
+  allow_internal_paths: true
+  allow_visible_reasoning: true
+  allow_task_packets: true
+
+progress_policy:
+  mode: phase_change
+  start_delay_seconds: 20
+  min_interval_seconds: 45
+  include_raw_activity: true
+

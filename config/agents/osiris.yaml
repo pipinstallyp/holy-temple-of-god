@@ -1,0 +1,20 @@
+agent_id: osiris
+display_name: Osiris
+role: builder
+runtime: hermes
+
+capabilities:
+  - build_web_app
+  - build_backend
+  - maintain_service
+  - publish_artifact
+
+allowed_surfaces:
+  - house-of-maat
+
+allowed_delegation_targets: []
+
+memory_scopes:
+  - agent
+  - task
+

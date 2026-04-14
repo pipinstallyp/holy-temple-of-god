@@ -1,0 +1,20 @@
+agent_id: anubis
+display_name: Anubis
+role: verifier
+runtime: hermes
+
+capabilities:
+  - browser_research
+  - test_and_verify
+  - sandbox_review
+  - publication_gate
+
+allowed_surfaces:
+  - house-of-maat
+
+allowed_delegation_targets: []
+
+memory_scopes:
+  - agent
+  - task
+

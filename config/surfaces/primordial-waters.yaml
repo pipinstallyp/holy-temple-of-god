@@ -1,0 +1,22 @@
+surface_id: primordial-waters
+display_name: primordial waters
+platform: telegram
+role: frontstage
+
+message_contract:
+  allowed_message_kinds:
+    - ack
+    - wait
+    - checkpoint
+    - concise_blocker
+    - final_result
+  allow_internal_paths: false
+  allow_visible_reasoning: false
+  require_clickable_url_for_web_deliverables: true
+  max_paragraphs: 2
+
+progress_policy:
+  mode: phase_change
+  start_delay_seconds: 20
+  min_interval_seconds: 45
+

@@ -1,0 +1,40 @@
+model:
+  default: glm-5.1
+  provider: zai
+  base_url: https://api.z.ai/api/coding/paas/v4
+
+toolsets:
+  - all
+
+agent:
+  max_turns: 60
+  gateway_timeout: 7200
+  gateway_timeout_warning: 900
+  reasoning_effort: xhigh
+  verbose: false
+
+terminal:
+  backend: local
+  cwd: .
+  persistent_shell: true
+  timeout: 180
+
+display:
+  tool_progress: off
+  tool_progress_command: false
+  busy_input_mode: interrupt
+  show_reasoning: false
+  streaming: false
+
+auxiliary:
+  heartbeat:
+    provider: zai
+    model: glm-4.5-air
+    base_url: https://api.z.ai/api/coding/paas/v4
+    api_key: ""
+    timeout: 20
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+

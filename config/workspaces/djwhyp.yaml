@@ -1,0 +1,26 @@
+workspace_id: djwhyp
+display_name: Holy Temple of God
+controller_agent: ra
+
+surfaces:
+  - primordial-waters
+  - house-of-maat
+
+agents:
+  - ra
+  - osiris
+  - bastet
+  - anubis
+
+policy_sets:
+  - channels
+  - delegation
+  - memory-scopes
+  - publication
+
+defaults:
+  frontstage_surface: primordial-waters
+  coordination_surface: house-of-maat
+  require_task_id_for_worker_handoffs: true
+  worker_coordination_mode: threaded-observation-only
+

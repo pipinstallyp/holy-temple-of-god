@@ -1,0 +1,27 @@
+agent_id: ra
+display_name: Ra
+role: controller
+runtime: hermes
+
+capabilities:
+  - interpret_request
+  - create_task
+  - route_assignment
+  - summarize_for_humans
+  - deliver_frontstage
+
+allowed_surfaces:
+  - primordial-waters
+  - house-of-maat
+
+allowed_delegation_targets:
+  - osiris
+  - bastet
+  - anubis
+
+memory_scopes:
+  - workspace
+  - surface
+  - task
+  - agent
+

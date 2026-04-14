@@ -1,0 +1,20 @@
+agent_id: bastet
+display_name: Bastet
+role: creative
+runtime: hermes
+
+capabilities:
+  - creative_write
+  - rewrite_copy
+  - ui_direction
+  - ux_refinement
+
+allowed_surfaces:
+  - house-of-maat
+
+allowed_delegation_targets: []
+
+memory_scopes:
+  - agent
+  - task
+
